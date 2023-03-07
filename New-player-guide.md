@@ -5,7 +5,7 @@
 In the main game of outer wilds, you pilot a spaceship that is able to exert force that exceeds the gravitation force exerted by the sun in very close orbit. When you're flying with only a jetpack, this is no longer true, and as such you need to take advantage of the natural paths that gravity take you on as much as possible. In general you can use the orbits of other celestial bodies to help estimate how you yourself might orbit. For example, if you want to orbit the sun without falling in or out, matching your orbital velocity with a planet that is orbiting at a similar radius to you will get you pretty close.
 ### Prograde and Retrograde
 When you're launching off of a planet's surface, a useful abstraction of the above concepts is whether you're moving prograde: in the direction the planet is going, or retrograde: against the direction the planet is going. Because the planets are generally moving faster than the player is able to in a short period of time, if you launch prograde you will move outward from the sun, whereas if you move retrograde, you'll fall into the sun.
-###Solar Orbit
+### Solar Orbit
 Most of the time, the most influential gravitational mass pulling on you will be the sun. If you're falling towards the sun and want to change that, rather than thrusting away from the sun, thrust tangential to it to build up enough speed to orbit and eventually move away from it. Likewise, if you're flying out of the solar system, rather than trying to arrest your velocity, it can be easier to slow your orbit around the sun and let gravity pull you in.
 
 ## Esoteric Transport
