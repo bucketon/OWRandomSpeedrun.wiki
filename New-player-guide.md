@@ -3,6 +3,8 @@
 ## Orbital Mechanics
 ### The Basics
 In the main game of outer wilds, you pilot a spaceship that is able to exert force that exceeds the gravitation force exerted by the sun in very close orbit. When you're flying with only a jetpack, this is no longer true, and as such you need to take advantage of the natural paths that gravity take you on as much as possible. In general you can use the orbits of other celestial bodies to help estimate how you yourself might orbit. For example, if you want to orbit the sun without falling in or out, matching your orbital velocity with a planet that is orbiting at a similar radius to you will get you pretty close.
+![](https://upload.wikimedia.org/wikipedia/commons/thumb/7/73/Newton_Cannon.svg/1200px-Newton_Cannon.svg.png)
+In the above diagram, A and B both land on the planet, C establishes a circular orbit, D establishes an elliptical orbit, and E achieves escape velocity. In all 5 examples, the force is applied tangential to the planet's surface, rather than directly away from the planet.
 ### Prograde and Retrograde
 When you're launching off of a planet's surface, a useful abstraction of the above concepts is whether you're moving prograde: in the direction the planet is going, or retrograde: against the direction the planet is going. Because the planets are generally moving faster than the player is able to in a short period of time, if you launch prograde you will move outward from the sun, whereas if you move retrograde, you'll fall into the sun.
 ### Solar Orbit
